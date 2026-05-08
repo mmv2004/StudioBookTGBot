@@ -1,0 +1,118 @@
+2025-08-05 23:48:52,395 - __main__ - INFO - Инициализация базы данных...
+2025-08-05 23:48:52,608 - __main__ - INFO - База данных инициализирована успешно
+2025-08-05 23:48:52,834 - __main__ - INFO - Бот запущен и готов к работе!
+2025-08-05 23:48:52,836 - aiogram.dispatcher - INFO - Start polling
+2025-08-05 23:48:52,999 - aiogram.dispatcher - INFO - Run polling for bot @ISStudioBookBot id=7879126458 - 'StudioBook'
+2025-08-05 23:48:58,220 - aiogram.event - INFO - Update id=931543100 is handled. Duration 735 ms by bot id=7879126458
+2025-08-05 23:49:00,786 - aiogram.event - INFO - Update id=931543101 is handled. Duration 500 ms by bot id=7879126458
+2025-08-05 23:49:02,719 - aiogram.event - INFO - Update id=931543102 is handled. Duration 296 ms by bot id=7879126458
+2025-08-05 23:49:17,569 - aiogram.event - INFO - Update id=931543103 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:49:29,245 - aiogram.event - INFO - Update id=931543104 is handled. Duration 296 ms by bot id=7879126458
+2025-08-05 23:49:40,623 - aiogram.event - INFO - Update id=931543105 is handled. Duration 421 ms by bot id=7879126458
+2025-08-05 23:49:47,725 - aiogram.event - INFO - Update id=931543106 is handled. Duration 452 ms by bot id=7879126458
+2025-08-05 23:49:50,879 - aiogram.event - INFO - Update id=931543107 is handled. Duration 468 ms by bot id=7879126458
+2025-08-05 23:49:58,840 - aiogram.event - INFO - Update id=931543108 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:50:03,346 - aiogram.event - INFO - Update id=931543109 is handled. Duration 390 ms by bot id=7879126458
+2025-08-05 23:50:04,470 - aiogram.event - INFO - Update id=931543110 is handled. Duration 390 ms by bot id=7879126458
+2025-08-05 23:50:06,731 - aiogram.event - INFO - Update id=931543111 is handled. Duration 514 ms by bot id=7879126458
+2025-08-05 23:50:09,617 - aiogram.event - INFO - Update id=931543112 is handled. Duration 202 ms by bot id=7879126458
+2025-08-05 23:50:34,316 - aiogram.event - INFO - Update id=931543113 is handled. Duration 656 ms by bot id=7879126458
+2025-08-05 23:50:42,297 - aiogram.event - INFO - Update id=931543114 is handled. Duration 250 ms by bot id=7879126458
+2025-08-05 23:50:43,924 - aiogram.event - INFO - Update id=931543115 is handled. Duration 328 ms by bot id=7879126458
+2025-08-05 23:50:45,658 - aiogram.event - INFO - Update id=931543116 is handled. Duration 437 ms by bot id=7879126458
+2025-08-05 23:50:46,658 - aiogram.event - INFO - Update id=931543117 is handled. Duration 202 ms by bot id=7879126458
+2025-08-05 23:50:53,517 - aiogram.event - INFO - Update id=931543118 is handled. Duration 93 ms by bot id=7879126458
+2025-08-05 23:50:57,114 - aiogram.event - INFO - Update id=931543119 is handled. Duration 108 ms by bot id=7879126458
+2025-08-05 23:51:05,293 - aiogram.event - INFO - Update id=931543120 is handled. Duration 438 ms by bot id=7879126458
+2025-08-05 23:51:10,328 - aiogram.event - INFO - Update id=931543121 is handled. Duration 203 ms by bot id=7879126458
+2025-08-05 23:51:14,713 - aiogram.event - INFO - Update id=931543122 is handled. Duration 202 ms by bot id=7879126458
+2025-08-05 23:51:27,221 - aiogram.event - INFO - Update id=931543123 is handled. Duration 250 ms by bot id=7879126458
+2025-08-05 23:51:28,604 - aiogram.event - INFO - Update id=931543124 is handled. Duration 155 ms by bot id=7879126458
+2025-08-05 23:51:38,578 - aiogram.event - INFO - Update id=931543125 is handled. Duration 609 ms by bot id=7879126458
+2025-08-05 23:51:48,099 - aiogram.event - INFO - Update id=931543126 is handled. Duration 296 ms by bot id=7879126458
+2025-08-05 23:51:49,328 - aiogram.event - INFO - Update id=931543127 is handled. Duration 297 ms by bot id=7879126458
+2025-08-05 23:51:50,246 - aiogram.event - INFO - Update id=931543128 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:51:54,037 - aiogram.event - INFO - Update id=931543129 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:51:55,476 - aiogram.event - INFO - Update id=931543130 is handled. Duration 514 ms by bot id=7879126458
+2025-08-05 23:51:57,728 - aiogram.event - INFO - Update id=931543131 is not handled. Duration 14 ms by bot id=7879126458
+2025-08-05 23:52:10,628 - aiogram.event - INFO - Update id=931543132 is handled. Duration 296 ms by bot id=7879126458
+2025-08-05 23:52:11,958 - aiogram.event - INFO - Update id=931543133 is handled. Duration 172 ms by bot id=7879126458
+2025-08-05 23:52:12,895 - aiogram.event - INFO - Update id=931543134 is handled. Duration 297 ms by bot id=7879126458
+2025-08-05 23:52:13,290 - aiogram.event - INFO - Update id=931543135 is handled. Duration 125 ms by bot id=7879126458
+2025-08-05 23:52:13,610 - aiogram.event - INFO - Update id=931543136 is handled. Duration 264 ms by bot id=7879126458
+2025-08-05 23:52:15,544 - aiogram.event - INFO - Update id=931543137 is handled. Duration 406 ms by bot id=7879126458
+2025-08-05 23:52:17,178 - aiogram.event - INFO - Update id=931543138 is handled. Duration 203 ms by bot id=7879126458
+2025-08-05 23:52:17,596 - aiogram.event - INFO - Update id=931543139 is handled. Duration 515 ms by bot id=7879126458
+2025-08-05 23:52:17,750 - aiogram.event - INFO - Update id=931543140 is handled. Duration 156 ms by bot id=7879126458
+2025-08-05 23:52:17,791 - aiogram.event - INFO - Update id=931543141 is handled. Duration 93 ms by bot id=7879126458
+2025-08-05 23:52:21,075 - aiogram.event - INFO - Update id=931543142 is handled. Duration 406 ms by bot id=7879126458
+2025-08-05 23:52:22,532 - aiogram.event - INFO - Update id=931543143 is handled. Duration 531 ms by bot id=7879126458
+2025-08-05 23:52:23,321 - aiogram.event - INFO - Update id=931543144 is handled. Duration 94 ms by bot id=7879126458
+2025-08-05 23:52:25,577 - aiogram.event - INFO - Update id=931543145 is handled. Duration 203 ms by bot id=7879126458
+2025-08-05 23:52:26,516 - aiogram.event - INFO - Update id=931543146 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:52:28,036 - aiogram.event - INFO - Update id=931543147 is handled. Duration 297 ms by bot id=7879126458
+2025-08-05 23:52:30,600 - aiogram.event - INFO - Update id=931543148 is handled. Duration 610 ms by bot id=7879126458
+2025-08-05 23:52:31,515 - aiogram.event - INFO - Update id=931543149 is handled. Duration 297 ms by bot id=7879126458
+2025-08-05 23:52:33,268 - aiogram.event - INFO - Update id=931543150 is handled. Duration 657 ms by bot id=7879126458
+2025-08-05 23:52:34,392 - aiogram.event - INFO - Update id=931543151 is handled. Duration 718 ms by bot id=7879126458
+2025-08-05 23:52:35,309 - aiogram.event - INFO - Update id=931543152 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:52:36,745 - aiogram.event - INFO - Update id=931543153 is handled. Duration 421 ms by bot id=7879126458
+2025-08-05 23:52:38,684 - aiogram.event - INFO - Update id=931543154 is handled. Duration 1000 ms by bot id=7879126458
+2025-08-05 23:52:39,500 - aiogram.event - INFO - Update id=931543155 is handled. Duration 500 ms by bot id=7879126458
+2025-08-05 23:52:41,351 - aiogram.event - INFO - Update id=931543156 is handled. Duration 233 ms by bot id=7879126458
+2025-08-05 23:52:43,392 - aiogram.event - INFO - Update id=931543157 is handled. Duration 703 ms by bot id=7879126458
+2025-08-05 23:52:44,422 - aiogram.event - INFO - Update id=931543158 is handled. Duration 406 ms by bot id=7879126458
+2025-08-05 23:52:45,949 - aiogram.event - INFO - Update id=931543159 is handled. Duration 203 ms by bot id=7879126458
+2025-08-05 23:52:49,819 - aiogram.event - INFO - Update id=931543160 is handled. Duration 171 ms by bot id=7879126458
+2025-08-05 23:52:53,327 - aiogram.event - INFO - Update id=931543161 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:52:54,864 - aiogram.event - INFO - Update id=931543162 is handled. Duration 405 ms by bot id=7879126458
+2025-08-05 23:52:56,292 - aiogram.event - INFO - Update id=931543163 is handled. Duration 313 ms by bot id=7879126458
+2025-08-05 23:52:58,447 - aiogram.event - INFO - Update id=931543164 is handled. Duration 406 ms by bot id=7879126458
+2025-08-05 23:52:59,368 - aiogram.event - INFO - Update id=931543165 is handled. Duration 1031 ms by bot id=7879126458
+2025-08-05 23:53:00,184 - aiogram.event - INFO - Update id=931543166 is handled. Duration 375 ms by bot id=7879126458
+2025-08-05 23:53:01,110 - aiogram.event - INFO - Update id=931543167 is handled. Duration 186 ms by bot id=7879126458
+2025-08-05 23:53:02,854 - aiogram.event - INFO - Update id=931543168 is handled. Duration 311 ms by bot id=7879126458
+2025-08-05 23:54:12,488 - aiogram.event - INFO - Update id=931543169 is not handled. Duration 0 ms by bot id=7879126458
+2025-08-05 23:54:19,241 - aiogram.event - INFO - Update id=931543170 is handled. Duration 811 ms by bot id=7879126458
+2025-08-05 23:54:21,691 - aiogram.event - INFO - Update id=931543171 is handled. Duration 187 ms by bot id=7879126458
+2025-08-05 23:54:24,564 - aiogram.event - INFO - Update id=931543172 is handled. Duration 296 ms by bot id=7879126458
+2025-08-05 23:54:28,223 - aiogram.dispatcher - INFO - Polling stopped
+2025-08-05 23:54:28,498 - __main__ - INFO - Соединение с базой данных закрыто
+2025-08-05 23:54:28,499 - aiogram.dispatcher - INFO - Polling stopped for bot @ISStudioBookBot id=7879126458 - 'StudioBook'
+2025-08-05 23:55:19,773 - __main__ - INFO - Инициализация базы данных...
+2025-08-05 23:55:19,972 - __main__ - INFO - База данных инициализирована успешно
+2025-08-05 23:55:20,369 - __main__ - INFO - Бот запущен и готов к работе!
+2025-08-05 23:55:20,370 - aiogram.dispatcher - INFO - Start polling
+2025-08-05 23:55:20,484 - aiogram.dispatcher - INFO - Run polling for bot @ISStudioBookBot id=7879126458 - 'StudioBook'
+2025-08-05 23:55:21,302 - aiogram.event - INFO - Update id=931543173 is handled. Duration 593 ms by bot id=7879126458
+2025-08-05 23:55:21,599 - aiogram.event - INFO - Update id=931543175 is handled. Duration 875 ms by bot id=7879126458
+2025-08-05 23:55:21,600 - aiogram.event - INFO - Update id=931543174 is handled. Duration 889 ms by bot id=7879126458
+2025-08-05 23:55:36,036 - aiogram.event - INFO - Update id=931543176 is handled. Duration 297 ms by bot id=7879126458
+2025-08-05 23:55:37,777 - aiogram.event - INFO - Update id=931543177 is handled. Duration 312 ms by bot id=7879126458
+2025-08-05 23:55:39,351 - aiogram.event - INFO - Update id=931543178 is handled. Duration 546 ms by bot id=7879126458
+2025-08-05 23:55:40,480 - aiogram.event - INFO - Update id=931543179 is handled. Duration 296 ms by bot id=7879126458
+2025-08-05 23:55:43,407 - aiogram.event - INFO - Update id=931543180 is handled. Duration 812 ms by bot id=7879126458
+2025-08-05 23:55:53,637 - aiogram.event - INFO - Update id=931543181 is handled. Duration 391 ms by bot id=7879126458
+2025-08-05 23:55:56,728 - aiogram.event - INFO - Update id=931543182 is handled. Duration 389 ms by bot id=7879126458
+2025-08-05 23:56:02,864 - aiogram.event - INFO - Update id=931543183 is handled. Duration 186 ms by bot id=7879126458
+2025-08-05 23:56:04,708 - aiogram.event - INFO - Update id=931543184 is handled. Duration 500 ms by bot id=7879126458
+2025-08-05 23:56:06,758 - aiogram.event - INFO - Update id=931543185 is handled. Duration 375 ms by bot id=7879126458
+2025-08-05 23:56:26,563 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2025-08-05 23:56:26,566 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7879126458)
+2025-08-05 23:56:35,939 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7879126458)
+2025-08-05 23:56:37,623 - aiogram.event - INFO - Update id=931543186 is handled. Duration 1687 ms by bot id=7879126458
+2025-08-05 23:56:52,949 - aiogram.event - INFO - Update id=931543187 is handled. Duration 422 ms by bot id=7879126458
+2025-08-05 23:56:56,931 - aiogram.event - INFO - Update id=931543188 is handled. Duration 500 ms by bot id=7879126458
+2025-08-05 23:56:58,312 - aiogram.event - INFO - Update id=931543189 is handled. Duration 139 ms by bot id=7879126458
+2025-08-05 23:57:03,708 - aiogram.event - INFO - Update id=931543190 is handled. Duration 516 ms by bot id=7879126458
+2025-08-05 23:57:04,921 - aiogram.event - INFO - Update id=931543191 is handled. Duration 313 ms by bot id=7879126458
+2025-08-05 23:57:06,668 - aiogram.event - INFO - Update id=931543192 is handled. Duration 625 ms by bot id=7879126458
+2025-08-05 23:57:09,781 - aiogram.event - INFO - Update id=931543193 is handled. Duration 452 ms by bot id=7879126458
+2025-08-05 23:57:11,171 - aiogram.event - INFO - Update id=931543194 is handled. Duration 313 ms by bot id=7879126458
+2025-08-05 23:57:11,370 - aiogram.event - INFO - Update id=931543195 is handled. Duration 202 ms by bot id=7879126458
+2025-08-05 23:57:12,905 - aiogram.event - INFO - Update id=931543196 is handled. Duration 500 ms by bot id=7879126458
+2025-08-05 23:57:28,595 - aiogram.event - INFO - Update id=931543197 is handled. Duration 1031 ms by bot id=7879126458
+2025-08-06 00:02:54,012 - aiogram.event - INFO - Update id=931543198 is not handled. Duration 16 ms by bot id=7879126458
+2025-08-06 00:03:30,049 - aiogram.dispatcher - INFO - Polling stopped
+2025-08-06 00:03:30,334 - __main__ - INFO - Соединение с базой данных закрыто
+2025-08-06 00:03:30,340 - aiogram.dispatcher - INFO - Polling stopped for bot @ISStudioBookBot id=7879126458 - 'StudioBook'
