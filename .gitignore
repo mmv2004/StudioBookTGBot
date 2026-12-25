@@ -1,0 +1,14 @@
+
+# Local configuration and generated files
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite3
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.idea/

@@ -154,6 +154,8 @@ def get_available_dates(days_ahead: int = 30) -> list:
 
 def get_time_slots(start_hour: int = 9, end_hour: int = 21, interval_minutes: int = 60) -> list:
     """Получить список временных слотов"""
+    if interval_minutes <= 0:
+        raise ValueError("Шаг записи должен быть положительным")
     time_slots = []
     current_time = datetime.strptime(f"{start_hour:02d}:00", "%H:%M")
     end_time = datetime.strptime(f"{end_hour:02d}:00", "%H:%M")
